@@ -1,0 +1,75 @@
+Enter the job role: python developer
+
+===== Interview Questions =====
+
+Here are five interview questions for the role of Python developer:
+
+1. What are the basic data types in Python, and how do you use them to declare variables? (Basic question)
+
+2. How do you implement exception handling in Python, and what are some best practices to keep in mind when using try-except blocks? (Intermediate question)
+
+3. Can you explain the difference between static typing and dynamic typing, and how does Python's dynamic typing affect the way you write and debug your code? (Technical question)
+
+4. Suppose you're building a web scraper that extracts data from a website, but the website has a rate limit on the number of requests you can make per minute. How would you design your scraper to comply with this rate limit and handle any potential errors that might occur during the scraping process? (Scenario-based question)
+
+5. Tell me about a time when you had to debug a difficult issue in your Python code. How did you approach the problem, and what steps did you take to resolve it? What did you learn from the experience, and how has it influenced your approach to debugging since then? (HR/Behavioral question)
+
+===== Start Interview =====
+
+
+1. What are the basic data types in Python, and how do you use them to declare variables? (Basic question)
+Your Answer: int,float,str,bool,tuple,dict and set. In python we declare variables by simply assigning a value to a name. we do not need to specify the data type
+
+2. How do you implement exception handling in Python, and what are some best practices to keep in mind when using try-except blocks? (Intermediate question)
+Your Answer: exception handling in python is implimented using try, except,else,and finally blocks
+
+3. Can you explain the difference between static typing and dynamic typing, and how does Python's dynamic typing affect the way you write and debug your code? (Technical question)
+Your Answer: static means the data type of a variable is known at complile time and cannot change ex:java,c++. Dynamic typing means the data type is determined at runtime and can change. ex: python,javascript.
+
+4. Suppose you're building a web scraper that extracts data from a website, but the website has a rate limit on the number of requests you can make per minute. How would you design your scraper to comply with this rate limit and handle any potential errors that might occur during the scraping process? (Scenario-based question)
+Your Answer: i would add time.sleep() between requests to stay under the rate limit. ill use try-excpet to catch errors like 429 or timeouts, and impliment retries with exponential backoff.ill also check the retry-after header and log failed requests to retry later
+
+5. Tell me about a time when you had to debug a difficult issue in your Python code. How did you approach the problem, and what steps did you take to resolve it? What did you learn from the experience, and how has it influenced your approach to debugging since then? (HR/Behavioral question)
+Your Answer: once i had a bug where my python script was crashing due to a keyerror when parsing JSON from API. i used print statements and logging to trace where the key was missing . then i added .get() with default values and proper try-except blocks to handle missing data
+
+===== Evaluation =====
+
+Here are the evaluations for each answer:
+
+**Question 1 Answer:**
+- Score: 8/10
+- Feedback: The candidate has listed most of the basic data types in Python, but missed mentioning the `list` type. Additionally, they correctly stated that Python does not require explicit type declaration for variables. However, they could have provided more detail, such as examples of how to declare variables of each data type.
+
+**Question 2 Answer:**
+- Score: 6/10
+- Feedback: The candidate has listed the basic components of exception handling in Python (try, except, else, and finally blocks). However, they did not provide any specific examples or best practices for using these blocks effectively. They could have mentioned the importance of handling specific exceptions, avoiding bare `except` clauses, and keeping the code within the `try` block minimal.
+
+**Question 3 Answer:**
+- Score: 8/10
+- Feedback: The candidate has correctly explained the difference between static and dynamic typing. They provided examples of languages that use each type of typing and correctly stated that Python is dynamically typed. However, they could have elaborated more on how Python's dynamic typing affects the coding and debugging process, such as the need for more runtime checks and the potential for type-related errors.
+
+**Question 4 Answer:**
+- Score: 9/10
+- Feedback: The candidate has provided a clear and well-structured approach to designing a web scraper that complies with a rate limit and handles potential errors. They mentioned using `time.sleep()` to space out requests, implementing retries with exponential backoff, and checking the `Retry-After` header. However, they could have mentioned the importance of rotating user agents and IP addresses to avoid being blocked by the website.
+
+**Question 5 Answer:**
+- Score: 8/10
+- Feedback: The candidate has provided a relevant example of a difficult issue they debugged in their Python code. They described their approach to tracing the error using print statements and logging, and how they added error handling to prevent similar issues in the future. However, they could have provided more detail about the specific steps they took to debug the issue and what they learned from the experience.
+
+**Overall Score:** 39/50
+**Strengths:**
+- The candidate has a good understanding of Python basics, including data types and exception handling.
+- They can think critically about designing a web scraper that complies with a rate limit and handles errors.
+- They have experience debugging difficult issues in their Python code.
+
+**Weaknesses:**
+- The candidate could improve their knowledge of advanced Python concepts, such as decorators, generators, and asynchronous programming.
+- They may benefit from more experience with testing frameworks and debugging tools, such as Pytest and PDB.
+- They could work on providing more detailed and specific examples in their answers.
+
+**Suggestions for Improvement:**
+- Practice explaining technical concepts in more detail, using specific examples and code snippets.
+- Review advanced Python topics, such as concurrency, parallelism, and metaprogramming.
+- Work on improving debugging skills, such as using a debugger, writing unit tests, and implementing logging and error handling mechanisms.
+
+Interview transcript saved as interview_transcript.txt
